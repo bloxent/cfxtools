@@ -31,7 +31,7 @@ final class Artifacts
             return $cached;
         }
         try {
-            $raw = Http::withHeaders(['User-Agent' => 'Byteprint-CfxTools/1.0'])->timeout(6)->connectTimeout(3)->get(self::LIST)->throw()->json();
+            $raw = Http::withHeaders(['User-Agent' => 'Bloxent-CfxTools/1.0'])->timeout(6)->connectTimeout(3)->get(self::LIST)->throw()->json();
             $found = self::read((array) $raw);
         } catch (Throwable) {
             $found = ['channels' => []];

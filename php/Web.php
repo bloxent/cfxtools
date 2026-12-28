@@ -26,7 +26,7 @@ final class Web
             ?: (preg_match('/^(0\.0\.0\.0|::|127\.)/', $allocation->ip) === 1 ? $server->node->fqdn : $allocation->ip);
         $host = str_contains($host, ':') ? '['.trim($host, '[]').']' : $host;
         try {
-            $answer = Http::withHeaders(array_filter(['User-Agent' => 'Byteprint-CfxTools/1.0', 'X-Players-Token' => $token]))
+            $answer = Http::withHeaders(array_filter(['User-Agent' => 'Bloxent-CfxTools/1.0', 'X-Players-Token' => $token]))
                 ->connectTimeout(2)->timeout(3)
                 ->withOptions(['allow_redirects' => false, 'proxy' => '', 'progress' => function ($all, $done): void {
                     throw_if($done > 3_000_000, \RuntimeException::class, 'too much');

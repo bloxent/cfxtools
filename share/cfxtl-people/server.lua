@@ -1,4 +1,4 @@
--- Part of "Tools for FiveM" (Byteprint, by Zrzur), MIT.
+-- Part of "Tools for FiveM" (Bloxent, by Zrzur), MIT.
 -- All commands are restricted: the console may use them, and in the game only who has "add_ace ... command.<name> allow".
 
 local RESOURCE = GetCurrentResourceName()

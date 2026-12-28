@@ -18,6 +18,7 @@ final class ToolsforFiveMProvider extends ExtensionProvider
 
     public function boot(): void
     {
+        Named::orStop($this->id(), $this->extensionPath());
         $this->loadExtensionTranslations();
         // The activity log of the panel only reads its own language files. This adds ours.
         $loader = $this->app->make('translator')->getLoader();
